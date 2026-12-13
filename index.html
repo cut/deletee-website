@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>deletee</title>
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="walkman.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Visitor counter -->
+  <div id="viewCounterUI">
+    <img
+      id="viewCounterImg"
+      src="https://api.visitorbadge.io/api/visitors?path=resent.you&amp;label=𖦹&amp;labelColor=%23000000&amp;countColor=%23000000&amp;style=plastic&amp;labelStyle=none"
+      alt="Views"
+    >
+  </div>
+
+  <!-- The page: the ASCII art, with everything else laid over it -->
+  <main class="screen">
+    <div class="artboard">
+      <img id="ascii-image" src="ascii_art.png" alt="ASCII art">
+
+      <!-- Cursor glitch and the hidden art, drawn by script.js -->
+      <canvas id="reveal-layer" aria-hidden="true"></canvas>
+
+      <nav class="social-links" aria-label="Social links">
+        <a href="https://instagram.com/anarch" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://discord.com/users/1376551457490341911" target="_blank" rel="noreferrer">Discord</a>
+        <a href="https://twitter.com/_delete" target="_blank" rel="noreferrer">Twitter</a>
+        <a href="https://open.spotify.com/user/prey" target="_blank" rel="noreferrer">Spotify</a>
+        <a href="https://steamcommunity.com/id/deaf" target="_blank" rel="noreferrer">Steam</a>
+      </nav>
+
+      <!-- Text marked data-glitch scrambles on hover. Line breaks in the intro are kept. -->
+      <div class="girl-textbox" data-glitch>Hi my name is Will
+21 M</div>
+
+      <div class="loved-message" data-glitch>you're loved.</div>
+    </div>
+  </main>
+
+  <!-- Synced lyrics, typed out by script.js -->
+  <div id="lyrics" class="lyrics" aria-hidden="true"></div>
+
+  <!-- Music player: a cassette deck, lying on its side at the right of the
+       page (style.css, section 6). The deck is drawn by walkman.js; script.js
+       (section 6) gives it the songs listed in PLAYLIST at the top of that file. -->
+  <wm-501 id="deck"></wm-501>
+</body>
+</html>
